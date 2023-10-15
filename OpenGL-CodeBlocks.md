@@ -1,3 +1,3 @@
 require:
-* lopengl32
+* -lopengl32
 * -lfreeglut
